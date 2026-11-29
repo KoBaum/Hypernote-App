@@ -63,13 +63,13 @@
       "iconURL": "https://raw.githubusercontent.com/KoBaum/Hypernote-App/HEAD/icon-docs.png?v=a50c51e6b3a3",
       "versions": [
         {
-          "version": "1.15.3",
-          "buildVersion": "9",
-          "date": "2026-11-29T11:52:52Z",
-          "localizedDescription": "Build 9",
-          "downloadURL": "https://github.com/KoBaum/Hypernote-App/releases/download/docs-9/KupinaDocs.ipa",
-          "size": 8542379,
-          "sha256": "cbdd624c1a57907f5c60c5213f70d4ca13800aee5d9093901b85516a6ff9a1c2",
+          "version": "1.16.0",
+          "buildVersion": "10",
+          "date": "2026-11-29T12:02:37Z",
+          "localizedDescription": "Build 10",
+          "downloadURL": "https://github.com/KoBaum/Hypernote-App/releases/download/docs-10/KupinaDocs.ipa",
+          "size": 8544442,
+          "sha256": "0332de80a78858cfe5126657b0802df2c9c93a9ba3c6537205621c1afbc33c1e",
           "minOSVersion": "17.0"
         }
       ],
