@@ -13,12 +13,12 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "106",
-          "date": "2026-12-05T05:40:14Z",
-          "localizedDescription": "Build 106",
-          "downloadURL": "https://github.com/KoBaum/Hypernote-App/releases/download/build-106/KupinaNotes.ipa",
-          "size": 3979898,
-          "sha256": "4ee43458f084c24040391d40dab32df94e428e8a324148cf243bf5a9aefafc56",
+          "buildVersion": "107",
+          "date": "2026-12-05T10:48:57Z",
+          "localizedDescription": "Build 107",
+          "downloadURL": "https://github.com/KoBaum/Hypernote-App/releases/download/build-107/KupinaNotes.ipa",
+          "size": 4081829,
+          "sha256": "54e49c3d00108eea16ce0899d5810fa413715979dd1badf5455b344f81799648",
           "minOSVersion": "17.0"
         }
       ],
